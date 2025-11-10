@@ -23,7 +23,7 @@ interface SidebarProps {
 const Header = React.memo<HeaderProps>(({ children }) => {
     return (
         <header
-            className="col-span-full mb-4 md:mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 transition-all duration-300"
+            className="col-span-full mb-3 md:mb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 transition-all duration-300 bg-slate-900/60 backdrop-blur-md rounded-xl p-4 border border-slate-700/50 shadow-lg"
             role="banner"
         >
             {children}
@@ -40,7 +40,7 @@ Header.displayName = 'AppLayout.Header'
 const MainContent = React.memo<MainContentProps>(({ children }) => {
     return (
         <main
-            className="col-span-full lg:col-span-2 space-y-4 md:space-y-6 transition-all duration-300"
+            className="col-span-full lg:col-span-2 space-y-3 md:space-y-4 transition-all duration-300"
             role="main"
             aria-label="Card counting interface"
         >
@@ -58,7 +58,7 @@ MainContent.displayName = 'AppLayout.MainContent'
 const Sidebar = React.memo<SidebarProps>(({ children }) => {
     return (
         <aside
-            className="col-span-full lg:col-span-1 space-y-4 md:space-y-6 transition-all duration-300"
+            className="col-span-full lg:col-span-1 space-y-3 md:space-y-4 transition-all duration-300"
             role="complementary"
             aria-label="Controls and history"
         >
@@ -78,7 +78,7 @@ Sidebar.displayName = 'AppLayout.Sidebar'
  * - Desktop (≥1024px): 3-column grid with header spanning full width
  *
  * Features:
- * - Dark theme with gradient background (slate-900 to slate-800)
+ * - Transparent background for modern look
  * - Responsive padding (p-4 on mobile, p-6 on desktop)
  * - Minimum height of 100vh
  * - Proper spacing between sections
@@ -88,8 +88,8 @@ Sidebar.displayName = 'AppLayout.Sidebar'
  */
 const AppLayoutComponent = React.memo<AppLayoutProps>(({ children }) => {
     return (
-        <div className="w-full min-h-screen bg-linear-to-br from-slate-900 via-slate-900 to-slate-800 p-4 md:p-6 transition-colors duration-300">
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 max-w-[1920px] mx-auto">
+        <div className="w-full min-h-screen bg-transparent p-3 md:p-5 transition-colors duration-300">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-3 md:gap-5 max-w-[1920px] mx-auto">
                 {children}
             </div>
         </div>

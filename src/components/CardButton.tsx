@@ -96,9 +96,9 @@ export const CardButton = React.memo<CardButtonProps>(
           relative
           w-full
           aspect-2/3
-          rounded-lg
+          rounded-xl
           overflow-hidden
-          border-2
+          border-3
           transition-all
           duration-200
           ease-out
@@ -106,13 +106,13 @@ export const CardButton = React.memo<CardButtonProps>(
           focus:ring-2
           focus:ring-blue-400
           focus:ring-offset-2
-          focus:ring-offset-slate-900
+          focus:ring-offset-transparent
           ${
               isDepleted
                   ? 'opacity-30 grayscale cursor-not-allowed border-slate-700 shadow-none'
                   : isPartial
-                    ? 'opacity-75 border-slate-600 hover:opacity-95 hover:scale-105 hover:shadow-xl hover:border-slate-500 active:scale-95 cursor-pointer shadow-md'
-                    : 'opacity-100 border-slate-600 hover:scale-105 hover:shadow-xl hover:border-slate-500 active:scale-95 cursor-pointer shadow-md'
+                    ? 'opacity-80 border-slate-500 hover:opacity-100 hover:scale-110 hover:shadow-2xl hover:border-slate-400 active:scale-95 cursor-pointer shadow-lg'
+                    : 'opacity-100 border-slate-500 hover:scale-110 hover:shadow-2xl hover:border-slate-400 active:scale-95 cursor-pointer shadow-lg'
           }
         `}
                 >
@@ -128,7 +128,7 @@ export const CardButton = React.memo<CardButtonProps>(
                     {isPartial && !isDepleted && (
                         <Badge
                             variant="secondary"
-                            className="absolute top-1 right-1 bg-slate-700/90 text-slate-200 border-slate-600 text-xs px-1.5 py-0.5 font-semibold shadow-md backdrop-blur-sm"
+                            className="absolute top-1.5 right-1.5 bg-slate-800/95 text-slate-100 border-slate-600 text-sm px-2 py-1 font-bold shadow-lg backdrop-blur-sm"
                         >
                             {remaining}
                         </Badge>

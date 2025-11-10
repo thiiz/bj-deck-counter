@@ -50,19 +50,19 @@ const RunningCountCard = React.memo<{ runningCount: number }>(
                 <Tooltip>
                     <TooltipTrigger asChild>
                         <div
-                            className="flex flex-col items-center justify-center rounded-lg bg-slate-800 p-4 md:p-6 shadow-lg border border-slate-700 hover:border-slate-600 hover:shadow-xl hover:scale-[1.02] transition-all duration-200 ease-out"
+                            className="flex flex-col items-center justify-center rounded-xl bg-slate-900/60 backdrop-blur-md p-5 md:p-7 shadow-xl border border-slate-700/50 hover:border-slate-600/70 hover:shadow-2xl hover:scale-[1.03] transition-all duration-200 ease-out"
                             role="region"
                             aria-label="Running count display"
                             tabIndex={0}
                         >
                             <span
-                                className="text-xs md:text-sm text-slate-400 mb-2 font-medium"
+                                className="text-sm md:text-base text-slate-300 mb-3 font-semibold tracking-wide"
                                 id="running-count-label"
                             >
                                 Running Count
                             </span>
                             <span
-                                className={`text-3xl md:text-4xl font-bold ${colorClass} transition-colors duration-300`}
+                                className={`text-4xl md:text-5xl font-bold ${colorClass} transition-colors duration-300`}
                                 aria-labelledby="running-count-label"
                                 aria-describedby="running-count-value"
                             >
@@ -115,19 +115,19 @@ const TrueCountCard = React.memo<{
             <Tooltip>
                 <TooltipTrigger asChild>
                     <div
-                        className="flex flex-col items-center justify-center rounded-lg bg-slate-800 p-4 md:p-6 shadow-lg border border-slate-700 hover:border-slate-600 hover:shadow-xl hover:scale-[1.02] transition-all duration-200 ease-out"
+                        className="flex flex-col items-center justify-center rounded-xl bg-slate-900/60 backdrop-blur-md p-5 md:p-7 shadow-xl border border-slate-700/50 hover:border-slate-600/70 hover:shadow-2xl hover:scale-[1.03] transition-all duration-200 ease-out"
                         role="region"
                         aria-label="True count display"
                         tabIndex={0}
                     >
                         <span
-                            className="text-xs md:text-sm text-slate-400 mb-2 font-medium"
+                            className="text-sm md:text-base text-slate-300 mb-3 font-semibold tracking-wide"
                             id="true-count-label"
                         >
                             True Count
                         </span>
                         <span
-                            className={`text-3xl md:text-4xl font-bold ${colorClass} transition-colors duration-300`}
+                            className={`text-4xl md:text-5xl font-bold ${colorClass} transition-colors duration-300`}
                             aria-labelledby="true-count-label"
                             aria-describedby="true-count-value"
                         >
@@ -178,19 +178,19 @@ const DecksRemainingCard = React.memo<{
             <Tooltip>
                 <TooltipTrigger asChild>
                     <div
-                        className="flex flex-col items-center justify-center rounded-lg bg-slate-800 p-4 md:p-6 shadow-lg border border-slate-700 hover:border-slate-600 hover:shadow-xl hover:scale-[1.02] transition-all duration-200 ease-out"
+                        className="flex flex-col items-center justify-center rounded-xl bg-slate-900/60 backdrop-blur-md p-5 md:p-7 shadow-xl border border-slate-700/50 hover:border-slate-600/70 hover:shadow-2xl hover:scale-[1.03] transition-all duration-200 ease-out"
                         role="region"
                         aria-label="Decks remaining display"
                         tabIndex={0}
                     >
                         <span
-                            className="text-xs md:text-sm text-slate-400 mb-2 font-medium"
+                            className="text-sm md:text-base text-slate-300 mb-3 font-semibold tracking-wide"
                             id="decks-remaining-label"
                         >
                             Decks Remaining
                         </span>
                         <span
-                            className="text-3xl md:text-4xl font-bold text-slate-300 transition-colors duration-300"
+                            className="text-4xl md:text-5xl font-bold text-slate-300 transition-colors duration-300"
                             aria-labelledby="decks-remaining-label"
                             aria-describedby="decks-remaining-value"
                         >
@@ -249,7 +249,7 @@ export const CountDisplay = React.memo<CountDisplayProps>(
         }, [runningCount, trueCount, decksRemaining])
 
         return (
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 w-full">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 w-full">
                 {/* ARIA live region for screen reader announcements */}
                 <div
                     className="sr-only"

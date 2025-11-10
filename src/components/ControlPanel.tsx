@@ -84,13 +84,13 @@ export const ControlPanel = React.memo<ControlPanelProps>(
 
         return (
             <div
-                className="flex flex-col gap-4"
+                className="flex flex-col gap-4 bg-slate-900/60 backdrop-blur-md rounded-xl p-5 border border-slate-700/50 shadow-xl"
                 role="region"
                 aria-labelledby="controls-heading"
             >
                 {/* Section Label */}
                 <h3
-                    className="text-base md:text-lg font-semibold text-slate-200"
+                    className="text-lg md:text-xl font-bold text-slate-200"
                     id="controls-heading"
                 >
                     Controls
@@ -103,16 +103,16 @@ export const ControlPanel = React.memo<ControlPanelProps>(
                     aria-label="Reset shoe and clear all counts. Keyboard shortcut: Control plus R"
                     aria-describedby="reset-description"
                     className={cn(
-                        'flex items-center justify-center gap-2 px-4 py-3 rounded-lg',
-                        'text-sm font-semibold transition-all duration-200 ease-out',
+                        'flex items-center justify-center gap-2 px-5 py-4 rounded-xl',
+                        'text-base font-bold transition-all duration-200 ease-out',
                         'bg-orange-600 text-white hover:bg-orange-700',
-                        'focus:outline-none focus:ring-2 focus:ring-orange-400 focus:ring-offset-2 focus:ring-offset-slate-900',
-                        'hover:scale-105 hover:shadow-xl active:scale-95',
-                        'shadow-lg shadow-orange-600/30'
+                        'focus:outline-none focus:ring-2 focus:ring-orange-400 focus:ring-offset-2 focus:ring-offset-transparent',
+                        'hover:scale-105 hover:shadow-2xl active:scale-95',
+                        'shadow-xl shadow-orange-600/40'
                     )}
                 >
                     <RotateCcw
-                        className="h-4 w-4 transition-transform duration-200 group-hover:rotate-180"
+                        className="h-5 w-5 transition-transform duration-200 group-hover:rotate-180"
                         aria-hidden="true"
                     />
                     <span>Reset Shoe</span>
@@ -120,11 +120,11 @@ export const ControlPanel = React.memo<ControlPanelProps>(
 
                 {/* Keyboard shortcut hint */}
                 <div
-                    className="text-xs text-slate-400 text-center"
+                    className="text-sm text-slate-300 text-center"
                     id="reset-description"
                 >
                     Keyboard:{' '}
-                    <kbd className="px-1.5 py-0.5 bg-slate-700 rounded text-slate-300 font-mono shadow-sm">
+                    <kbd className="px-2 py-1 bg-slate-700/80 rounded text-slate-200 font-mono shadow-md">
                         Ctrl+R
                     </kbd>
                 </div>

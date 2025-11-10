@@ -39,6 +39,11 @@ body {
     }
 }
 
+/* Custom border width for cards */
+.border-3 {
+    border-width: 3px;
+}
+
 /* Custom scrollbar styling for card history and other scrollable areas */
 .custom-scrollbar::-webkit-scrollbar {
     width: 8px;

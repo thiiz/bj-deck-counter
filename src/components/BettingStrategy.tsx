@@ -115,11 +115,11 @@ export const BettingStrategy = React.memo<BettingStrategyProps>(
                         <div
                             className={`
               flex flex-col items-center justify-center 
-              rounded-lg p-6 md:p-8 shadow-lg 
+              rounded-xl p-7 md:p-9 shadow-xl 
               bg-linear-to-br ${recommendation.bgGradient}
               border ${recommendation.borderColor}
-              hover:border-opacity-80 hover:shadow-xl hover:scale-[1.02]
-              transition-all duration-300 ease-out
+              hover:border-opacity-80 hover:shadow-2xl hover:scale-[1.03]
+              transition-all duration-300 ease-out backdrop-blur-md
             `}
                             role="region"
                             aria-label="Betting strategy recommendation"
@@ -136,7 +136,7 @@ export const BettingStrategy = React.memo<BettingStrategyProps>(
                             </div>
 
                             <span
-                                className="text-xs md:text-sm text-slate-400 mb-3 font-medium"
+                                className="text-sm md:text-base text-slate-300 mb-4 font-semibold tracking-wide"
                                 id="betting-strategy-label"
                             >
                                 Betting Strategy
@@ -145,7 +145,7 @@ export const BettingStrategy = React.memo<BettingStrategyProps>(
                             {/* Multiplier display */}
                             <span
                                 className={`
-                text-4xl md:text-5xl font-bold mb-2
+                text-5xl md:text-6xl font-bold mb-2
                 ${recommendation.textColor}
                 transition-colors duration-300
               `}
@@ -166,7 +166,7 @@ export const BettingStrategy = React.memo<BettingStrategyProps>(
                             {/* Label display */}
                             <span
                                 className={`
-                text-base md:text-lg font-medium
+                text-lg md:text-xl font-semibold
                 ${recommendation.textColor}
                 transition-colors duration-300
               `}

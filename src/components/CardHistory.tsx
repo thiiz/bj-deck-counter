@@ -83,17 +83,17 @@ const HistoryEntry = React.memo<{ entry: CardHistoryEntry }>(({ entry }) => {
 
     return (
         <div
-            className="flex items-center justify-between p-3 rounded-lg bg-slate-800/50 border border-slate-700/50 hover:bg-slate-800 hover:border-slate-600/50 hover:shadow-md transition-all duration-200 ease-out"
+            className="flex items-center justify-between p-3.5 rounded-xl bg-slate-800/60 border border-slate-700/50 hover:bg-slate-800/80 hover:border-slate-600/70 hover:shadow-lg transition-all duration-200 ease-out"
             role="listitem"
             aria-label={srDescription}
         >
             {/* Card Info */}
             <div className="flex items-center gap-3">
-                <div className="flex items-center gap-1" aria-hidden="true">
-                    <span className="text-base md:text-lg font-bold text-slate-200">
+                <div className="flex items-center gap-1.5" aria-hidden="true">
+                    <span className="text-lg md:text-xl font-bold text-slate-200">
                         {entry.rank}
                     </span>
-                    <span className={`text-lg md:text-xl ${suitColor}`}>
+                    <span className={`text-xl md:text-2xl ${suitColor}`}>
                         {suitSymbol}
                     </span>
                 </div>
@@ -104,11 +104,11 @@ const HistoryEntry = React.memo<{ entry: CardHistoryEntry }>(({ entry }) => {
                 className="flex items-center gap-3 md:gap-4"
                 aria-hidden="true"
             >
-                <span className={`text-sm font-semibold ${countColor}`}>
+                <span className={`text-base font-bold ${countColor}`}>
                     {entry.countValue > 0 ? '+' : ''}
                     {entry.countValue}
                 </span>
-                <span className="text-xs text-slate-500">{relativeTime}</span>
+                <span className="text-sm text-slate-400">{relativeTime}</span>
             </div>
         </div>
     )
@@ -134,9 +134,9 @@ export const CardHistory = React.memo<CardHistoryProps>(({ history }) => {
     }, [history.length])
 
     return (
-        <div className="flex flex-col h-full">
+        <div className="flex flex-col h-full bg-slate-900/60 backdrop-blur-md rounded-xl p-5 border border-slate-700/50 shadow-xl">
             <h3
-                className="text-base md:text-lg font-semibold text-slate-200 mb-3"
+                className="text-lg md:text-xl font-bold text-slate-200 mb-4"
                 id="card-history-heading"
             >
                 Card History
@@ -155,7 +155,7 @@ export const CardHistory = React.memo<CardHistoryProps>(({ history }) => {
             >
                 {history.length === 0 ? (
                     <div
-                        className="flex items-center justify-center h-32 text-slate-500 text-sm"
+                        className="flex items-center justify-center h-32 text-slate-400 text-base"
                         role="status"
                     >
                         No cards selected yet

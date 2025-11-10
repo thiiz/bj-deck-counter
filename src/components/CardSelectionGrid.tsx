@@ -55,15 +55,15 @@ function getCardId(suit: Suit, rank: Rank): string {
 export const CardSelectionGrid = React.memo<CardSelectionGridProps>(
     ({ deckCount, selectedCards, onCardSelect }) => {
         return (
-            <div className="w-full">
+            <div className="w-full bg-slate-900/40 backdrop-blur-sm rounded-xl p-4 md:p-6 border border-slate-700/50 shadow-xl">
                 {/* Grid container with responsive layout */}
                 <div
                     className="
           grid
-          gap-1.5
-          sm:gap-2
-          md:gap-3
-          lg:gap-4
+          gap-2
+          sm:gap-3
+          md:gap-4
+          lg:gap-5
           grid-cols-13
           auto-rows-fr
         "
