@@ -1,5 +1,5 @@
 [package]
-name = "powersync-tauri"
+name = "tauri-app"
 version = "0.1.0"
 description = "A Tauri App"
 authors = ["you"]

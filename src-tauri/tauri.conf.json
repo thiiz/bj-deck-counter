@@ -1,7 +1,7 @@
 {
   "build": {
-    "beforeDevCommand": "pnpm dev",
-    "beforeBuildCommand": "pnpm build",
+    "beforeDevCommand": "bun dev",
+    "beforeBuildCommand": "bun build",
     "frontendDist": "../dist",
     "devUrl": "http://localhost:1420"
   },
@@ -16,10 +16,10 @@
       "icons/icon.ico"
     ]
   },
-  "productName": "powersync-tauri",
-  "mainBinaryName": "powersync-tauri",
+  "productName": "tauri-app",
+  "mainBinaryName": "tauri-app",
   "version": "0.1.0",
-  "identifier": "com.powersync.app",
+  "identifier": "com.tauri.app",
   "plugins": {},
   "app": {
     "security": {
@@ -27,7 +27,7 @@
     },
     "windows": [
       {
-        "title": "PowerSync Tauri",
+        "title": "Tauri App",
         "width": 800,
         "height": 600,
         "useHttpsScheme": true
