@@ -27,10 +27,18 @@
     },
     "windows": [
       {
-        "title": "Tauri App",
-        "width": 800,
-        "height": 600,
-        "useHttpsScheme": true
+        "title": "Deck Overlay",
+        "width": 750,
+        "height": 420,
+        "x": 10,
+        "y": 10,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": false,
+        "resizable": false,
+        "skipTaskbar": false,
+        "useHttpsScheme": true,
+        "shadow": true
       }
     ]
   }
